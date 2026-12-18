@@ -4,3 +4,6 @@
 .journey :is(h1,h2,h3){color:var(--flagship-gold)}
 .orbit[data-astro-cid-jjz2rzbz] a[data-astro-cid-jjz2rzbz][aria-expanded=true] span[data-astro-cid-jjz2rzbz]{color:var(--flagship-gold)}
 .inspector-content[data-astro-cid-jjz2rzbz] h2[data-astro-cid-jjz2rzbz]{color:var(--flagship-gold)}
+
+/* Expertise inspector: gold heading only; preserve description text color */
+.inspector-content h2{color:var(--flagship-gold)!important}
