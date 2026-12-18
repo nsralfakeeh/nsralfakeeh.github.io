@@ -46,9 +46,11 @@
 
 :root[dir="rtl"] .universe-hero { padding-block-start: 0 !important; }
 :root[dir="rtl"] .universe-hero .universe-signature {
-  transform: translateY(-.4rem);
   direction: rtl;
   text-align: right !important;
+}
+:root[dir="rtl"] .universe-hero .universe-signature h1 {
+  transform: translateY(-.35rem);
 }
 :root[dir="rtl"] .universe-hero .universe-signature :is(h1,p,.hero-intro,.homepage-actions,.universe-meta) {
   text-align: right !important;
