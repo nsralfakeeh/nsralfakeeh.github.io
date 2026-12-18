@@ -5,3 +5,6 @@
 
 /* Selected competency title in the resume detail panel; keep its description unchanged */
 [data-astro-cid-tijdvqzg][data-resume-mode=creative][data-resume-ready] .competency[data-astro-cid-tijdvqzg][data-selected] h3[data-astro-cid-tijdvqzg]{color:var(--flagship-gold)!important}
+
+/* Selected competency choice label — gold; detail description remains unchanged */
+[data-astro-cid-tijdvqzg][data-resume-mode=creative][data-resume-ready] .competency-choices[data-astro-cid-tijdvqzg] button[data-astro-cid-tijdvqzg][aria-pressed=true]{color:var(--flagship-gold)!important}
