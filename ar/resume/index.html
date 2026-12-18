@@ -18,6 +18,12 @@
 </style>
 <style id="nf-page-start-alignment">
 /* Shared Arabic page rhythm: align the opening edge with the Expertise system. */
+/* Match the right-hand content start to the Expertise section's inner frame. */
+:root[dir="rtl"] main > :first-child .page-width,
+:root[dir="rtl"] main > .page-width {
+  max-inline-size: 105rem !important;
+  padding-inline: calc(clamp(1rem, 3.35vw, 3rem) + clamp(1rem, 3vw, 3rem)) !important;
+}
 :root[dir="rtl"] main > :first-child {
   margin-block-start: 0 !important;
 }
